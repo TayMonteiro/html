@@ -8,16 +8,20 @@
         table{
             border: 1px solid black;
             border-collapse: collapse;
-            width: 600px;
-            height: 600px;
+            width: 400px;
+            height: 400px;
             font-family: Arial, Helvetica, sans-serif;
+        }
+        thead{
+            height: 20px;
         }
         thead > tr > th{
             background-color: grey;
             color: white;
-            padding: 20px;
-            height: 30px;
-
+            padding: 30px;
+        }
+        tbody{
+            text-align: center;
         }
         td{
             border: 1px solid black;
@@ -26,9 +30,11 @@
         th {
             border: 1px solid black;
         }
-        th.nota{
-            width: 100px;
+        thead#nota{
+            
         }
+      
+     
     </style>
 </head>
 <body>
@@ -37,69 +43,68 @@
               <tr>
                 <th scope="col">Área</th>
                 <th scope="col">Disciplinas</th>
-                <th scope="colgroup">Notas</th>
+                <th colspan="2" scope="colgroup" style="padding-top: 0.1px;" id="nota">Notas</th>
                 <th>Média</th>
              </tr>
-             <tr>
-                <th></th>
-                <th>Nota 1</th>
-                <th>Nota 2</th>
-              
-             </tr>
-    
         </thead>
-            <tbody>
-                <tr>
-                    <th rowspan="4">Exatas</th>
-                        <td>Matemática</td>
-                        <td>0.0</td>
-                        <td>0.0</td>
-                        <td>0.0</td>
-                </tr>
-                <tr>
-                    <td>Física</td>
-                    <td>0.0</td>
-                    <td>0.0</td>
-                    <td>0.0</td>
+
+        <tbody>
+            <tr>
+                <th rowspan="4">Exatas</th>
+                <td>Matemática</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                     
+            </tr>
+            <tr>
+                <td>Física</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
                 
-                </tr>
-                <tr>
-                    <td>Química</td>
-                    <td>0.0</td>
-                    <td>0.0</td>
-                    <td>0.0</td>
+            </tr>
+            <tr>
+                <td>Química</td>
+                <td>0.0</td>
+                <td>0.0</td> 
+                <td>0.0</td>
+                  
                 
-                </tr>
-                    <tr>
-                    <td>Biologia</td>
-                    <td>0.0</td>
-                    <td>0.0</td>
-                    <td>0.0</td>
-                
-                </tr>
-                <tr>
-                    <th colspan="4" style="background-color: gray; color: white; text-align: left; padding-left: 10px;">Média de Exatas</th>
-                </tr>
+            </tr>
+            <tr>
+                <td>Biologia</td>
+                <td>0.0</td>
+                <td>0.0</td>
+                <td>0.0</td>
+            </tr>
+            
+            <tr>
+                <th colspan="4" style="background-color: gray; color: white; text-align: left; padding-left: 10px;">Média de Exatas</th>
+                <td style="background-color: grey; color: white; font-weight: bold;">0.0</td>
+            </tr>
                 <tr>
                     <th rowspan="2">Humanas</th>
-                        <td>História</td>
-                        <td>0.0</td>
-                        <td>0.0</td>
-                        <td>0.0</td>
-                </tr>
-                    <tr>
-                        <td>Geografia</td>
-                        <td>0.0</td>
-                        <td>0.0</td>
-                        <td>0.0</td>
-                
-                </tr>
-                    <tr>
-                        <th colspan="4" style="background-color: grey;
-                color: white; font-size: bold; text-align: left;padding-left: 10px;">Média de Humanas</th>
-                </tr>
-            </tbody>
-        </table>
-    </thead>
+                    <td>História</td>
+                    <td>0.0</td>
+                    <td>0.0</td>
+                    <td>0.0</td>
+                        
+            </tr>
+                <tr>
+                    <td>Geografia</td>
+                    <td>0.0</td>
+                    <td>0.0</td>
+                    <td>0.0</td>
+      
+            </tr>
+            <tr>
+                    <th colspan="4" style="background-color: grey;
+            color: white; font-size: bold; text-align: left;padding-left: 10px;">Média de Humanas</th>
+                    <td style="background-color: grey; color: white; font-weight: bold;">0.0</td>
+            </tr>
+              
+        </tbody>
+    </table>  
 </body>
 </html>
